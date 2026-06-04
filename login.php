@@ -126,6 +126,33 @@ if (isset($_GET['succes'])) {
     .alert-erreur { background: #ffebee; color: #c62828; border-left: 4px solid #c62828; }
     .alert-succes { background: #e8f5e9; color: var(--vert-fonce); border-left: 4px solid var(--vert); }
 
+    /* Bloc démo */
+    .demo-box {
+      background: #e8f5e9;
+      border: 1px solid #a5d6a7;
+      border-left: 4px solid var(--vert);
+      border-radius: 8px;
+      padding: 14px 18px;
+      margin-top: 22px;
+    }
+    .demo-box .demo-titre {
+      font-weight: bold;
+      color: var(--vert-fonce);
+      margin-bottom: 10px;
+      font-size: 0.92rem;
+    }
+    .demo-box .role {
+      font-weight: bold;
+      color: var(--vert);
+      font-size: 0.88rem;
+      margin-top: 6px;
+      margin-bottom: 2px;
+    }
+    .demo-box .identifiant {
+      color: #374151;
+      font-size: 0.88rem;
+    }
+
     footer {
       background: rgba(0,0,0,0.3);
       color: var(--blanc);
@@ -135,16 +162,16 @@ if (isset($_GET['succes'])) {
       font-size: 0.82rem;
     }
     .header-logo img {
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
-}
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
   </style>
 </head>
 <body>
 
 <header>
- <div class="header-logo">
+  <div class="header-logo">
     <img src="images/logo_gauche.png" alt="Logo gauche">
   </div>
   <div class="header-title">
@@ -182,6 +209,14 @@ if (isset($_GET['succes'])) {
         <a href="inscription.php" class="btn btn-jaune"> S'inscrire</a>
       </div>
     </form>
+
+    <!-- Bloc identifiants de démonstration -->
+    <div class="demo-box">
+      <p class="demo-titre">Identifiants de démonstration :</p>
+      <p class="role">Admin :</p>
+      <p class="identifiant">admin@plateforme.com &nbsp;/&nbsp; password</p>
+    </div>
+
   </div>
 </div>
 
